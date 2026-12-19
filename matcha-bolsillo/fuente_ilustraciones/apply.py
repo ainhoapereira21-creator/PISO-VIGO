@@ -1,6 +1,6 @@
 import pymupdf as fitz, sys
 from PIL import Image
-SRC='/home/user/PISO-VIGO/matcha-bolsillo/1_INTERIOR_El_ritual_del_te_matcha_6x9_BN_118pag.pdf'
+SRC='ink/orig.pdf'
 OUT=sys.argv[1]
 pages=[int(x) for x in open('ink/pages.txt').read().split()]
 d=fitz.open(SRC)
@@ -23,7 +23,7 @@ for p in pages:
         pg.add_redact_annot(r+(-2,-2,2,2), fill=False)
         pg.apply_redactions(images=fitz.PDF_REDACT_IMAGE_NONE, graphics=fitz.PDF_REDACT_LINE_ART_REMOVE_IF_TOUCHED, text=fitz.PDF_REDACT_TEXT_NONE)
     top=cb+22; free=FOOT-top
-    img=f'ink/fing2/{p}.png'
+    img=f'ink/fingj/{p}.jpg'
     w,h=Image.open(img).size; ar=w/h
     notes = False
     ih=min(215, free-6)
