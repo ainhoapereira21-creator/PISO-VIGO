@@ -67,7 +67,7 @@ Un regalo para quien ya lo ama y para quien quiere empezar.
 - Título nuevo en la portadilla, la página de título, los créditos y las 53 cabeceras de página.
 - Subtítulo sin «rituales», para no repetir la palabra del título.
 - Todo el interior pasa de color a escala de grises: es más barato de imprimir y no quedan colores sueltos.
-- Cubierta nueva: fondo verde bosque con textura de lino, título en Cormorant Garamond, sello de «55 recetas» y una enredadera de *Camellia sinensis* con flores en la parte baja.
+- Cubierta nueva: fondo verde bosque con textura de lino, título en Cormorant Garamond, 茶道 («sadō», el camino del té) en japonés bajo el título, sello de «55 recetas» y una enredadera de *Camellia sinensis* con flores en la parte baja.
 - Los textos y las 55 recetas no cambian.
 
 ## Antes de pulsar «Publicar»
