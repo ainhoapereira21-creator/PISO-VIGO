@@ -84,3 +84,7 @@ Un regalo para quien ya lo ama y para quien quiere empezar.
 ## «El consejo del chef» (19 de diciembre)
 
 49 recetas llevan ahora un recuadro gris «El consejo del chef» bajo la preparación: cómo saber que está en su punto, el error típico y qué usar si falta un ingrediente. No lo llevan la mayonesa (ya tenía «Un pequeño secreto») ni las recetas de belleza (ya tienen sus notas de seguridad). Mismas 118 páginas: el lomo y la cubierta no cambian.
+
+## Cubierta nueva «lujo botánico» (19 de diciembre)
+
+Fondo beige de papel, verde profundo y filetes dorados. La ilustración es la lámina de la planta del té (Camellia sinensis) de Köhler's Medizinal-Pflanzen, 1887: dominio público, sin derechos ni atribución obligatoria, sin IA (en KDP marca «no» en contenido generado con IA). Una rama cruza el lomo por arriba, lejos del código de barras. Misma medida: 12,516 × 9,25 in, lomo 0,266 in, 118 páginas, blanco y negro, papel blanco, acabado mate.
