@@ -80,3 +80,7 @@ Un regalo para quien ya lo ama y para quien quiere empezar.
 - Las imágenes van en escala de grises, a unos 330 ppp. Las 118 páginas, el texto, los márgenes y el lomo no cambian, así que la cubierta sigue sirviendo.
 - Las 10 aperturas de capítulo (páginas grises) también tienen ilustración nueva en tinta blanca, distinta en cada capítulo.
 - `fuente_ilustraciones/` contiene el código que genera las ilustraciones, por si hay que retocar alguna.
+
+## «El consejo del chef» (19 de diciembre)
+
+49 recetas llevan ahora un recuadro gris «El consejo del chef» bajo la preparación: cómo saber que está en su punto, el error típico y qué usar si falta un ingrediente. No lo llevan la mayonesa (ya tenía «Un pequeño secreto») ni las recetas de belleza (ya tienen sus notas de seguridad). Mismas 118 páginas: el lomo y la cubierta no cambian.
