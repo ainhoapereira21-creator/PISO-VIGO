@@ -73,3 +73,9 @@ Un regalo para quien ya lo ama y para quien quiere empezar.
 ## Antes de pulsar «Publicar»
 - Revisa el interior y la cubierta en el **previsualizador de KDP**, con atención al lomo y a los márgenes.
 - Si puedes, pide una **prueba de autor** impresa.
+
+## Ilustraciones nuevas (19 de diciembre)
+- 61 ilustraciones nuevas de estilo tinta japonesa (sumi-e): una distinta para cada una de las 55 recetas, más Usucha, Koicha, «El dulce antes del té», «La bandeja de diciembre», «Seguridad y fuentes» y «Al retirar la mascarilla».
+- Cada dibujo muestra la receta y sus ingredientes reales (fresas, canela, espresso, piña, soba, salmón con sésamo…). Lleva un fondo propio de cada capítulo (ensō, luna, pincelada, bambú, pino, camelia) y un pequeño sello 茶.
+- Las imágenes van en escala de grises, a unos 330 ppp. Las 118 páginas, el texto, los márgenes y el lomo no cambian, así que la cubierta sigue sirviendo.
+- `fuente_ilustraciones/` contiene el código que genera las ilustraciones, por si hay que retocar alguna.
