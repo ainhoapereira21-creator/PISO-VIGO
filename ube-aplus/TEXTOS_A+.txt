@@ -9,13 +9,13 @@ MÓDULO 1 · Encabezado de imagen con texto estándar
 01_Portadas.jpg
 
 Titular
-Un libro de ube en español
+UBE, el libro. Edición en español
 
 Texto
 En Miami probé un matcha con espuma violeta que me supo a coco y a vainilla. Quise saber qué más podía hacer con aquel ñame morado. Aquí están su historia, sus secretos y 55 recetas, ilustrados en color. El mismo libro, con una portada para la tapa blanda y otra para la tapa dura.
 
 Texto alternativo
-Las dos portadas de UBE, el libro: la tapa blanda con una enredadera verde y la tapa dura lila con ñames morados.
+«Edición en español» sobre las dos portadas de UBE, el libro: la tapa blanda con una enredadera verde y la tapa dura lila con ñames morados.
 
 
 MÓDULO 2 · Encabezado de imagen con texto estándar
